@@ -1,0 +1,21 @@
+# Основные библиотеки для работы с трансформерами и датасетами
+transformers>=4.30.0
+datasets>=2.12.0
+tokenizers>=0.13.0
+accelerate>=0.20.0
+
+# PyTorch (раскомментируйте нужную строку под вашу систему)
+# Для CUDA 11.8 (Windows/Linux)
+torch>=2.0.0 --index-url https://download.pytorch.org/whl/cu118
+# Для CPU (без GPU)
+# torch>=2.0.0
+
+# Вспомогательные библиотеки
+numpy>=1.24.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+tqdm>=4.65.0
+ipywidgets>=8.0.0
+
+# Для визуализации
+matplotlib>=3.7.0
